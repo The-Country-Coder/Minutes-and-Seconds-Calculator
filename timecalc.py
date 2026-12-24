@@ -52,7 +52,7 @@ def totalTimeFunction(minutes, seconds):
 
 def main():
 
-    minCalculator()  # Example usage: 5 minutes and 120 seconds
+    minCalculator()
 
 if __name__ == "__main__":
     main()
